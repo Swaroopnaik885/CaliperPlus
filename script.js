@@ -1,5 +1,4 @@
 import { animate } from "https://cdn.jsdelivr.net/npm/motion@latest/+esm";
-import { delay, delayInSeconds } from "https://cdn.jsdelivr.net/npm/motion@latest/+esm";
 
 // Client Experiences Card Stack
 const container = document.getElementById("CE-cards");
