@@ -1,14 +1,19 @@
 <!DOCTYPE html>
 <html class="overflow-x-hidden scrollbar-hide" lang="en">
     <head>
-        <title>Home Page</title>
-
         <meta charset="utf-8">
-        <meta name="description" content="">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-
-        <link rel="icon" type="image/png" href="SVG/Logo.svg">
+        
+        <title>CaliperPlus</title>
+        
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="description" content="Explore CaliperPlus, a fictional automotive website design concept showcasing responsive web design, modern UI/UX, and frontend development.">
+        <meta name="author" content="Swaroop Naik">
+        
+        <link rel="canonical" href="https://swaroopnaik885.github.io/CaliperPlus/">
+        
+        <link rel="icon" type="image.webp" href="SVG/Logo.svg">
+        
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700" rel="stylesheet">
@@ -49,20 +54,30 @@
                 will-change: transform, opacity, filter;
             }
             img {
-              -webkit-user-drag: none;
-              user-drag: none;
+                -webkit-user-drag: none;
+                user-drag: none;
             }
         </style>
+
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "WebSite",
+                "name": "CaliperPlus",
+                "url": "https://swaroopnaik885.github.io/CaliperPlus/",
+                "description": "A fictional automotive website design concept showcasing responsive web design, modern UI/UX, and frontend development."
+            }
+        </script>
 
     </head>
     <body id="body" class="w-full h-auto m-0 p-0 scroll-smooth select-none relative bg-black text-white lg:overflow-x-visible">
 
         <nav class="w-full h-[5.3rem] px-24 hidden lg:flex justify-between items-center bg-black sticky top-0 z-50 shadow-[0px_4px_13.5px_1px_rgba(255,255,255,0.08)]">
             <a href="index.html" id="logo" draggable="false" class="w-auto h-auto flex justify-center items-center gap-2 cursor-pointer">
-                <img src="SVG/Logo.svg" alt="Logo" loading="lazy" draggable="false" class="w-16 h-auto">
+                <img src="SVG/Logo.svg" alt="CaliperPlus" loading="lazy" draggable="false" class="w-16 h-auto">
                 <div id="L-Text" class="w-auto h-auto flex flex-col justify-center items-center">
-                    <h1 class="font-['Zen_Dots'] text-sm">CaliperPlus</h1>
-                    <h6 class="font-['Ubuntu'] text-[8px] font-medium">YOUR CAR Detailing SHOP</h6>
+                    <span class="font-['Zen_Dots'] text-sm">CaliperPlus</span>
+                    <h6 class="font-['Ubuntu'] text-[8px] font-medium">AUTOMOTIVE WEBSITE CONCEPT</h6>
                 </div>
             </a>
             <ul class="w-auto h-auto flex justify-center items-center gap-16 font-['Ubuntu'] text-sm font-medium">
@@ -78,7 +93,7 @@
                         <a href="Pages/WW.html" draggable="false" class="hover:text-red-700 cursor-pointer transition">Wrap Jobs</a>
                         <a href="Pages/DI.html" draggable="false" class="hover:text-red-700 cursor-pointer transition">Detailing and Interior cleaning</a>
                         <a href="Pages/IC.html" draggable="false" class="hover:text-red-700 cursor-pointer transition">Insurance Claims</a>
-                        <a href="#" draggable="false" class="hover:text-red-700 cursor-pointer transition">Other Services</a>
+                        <span class="hover:text-red-700 cursor-pointer transition">Other Services</span>
                     </ul>
                 </details>
                 <a href="Pages/Service.html" draggable="false" class="w-auto h-auto uppercase font-medium tracking-wider hover:text-red-700 cursor-pointer transition">Service Enquiry</a>
@@ -87,10 +102,10 @@
 
         <nav class="w-full h-auto px-6 py-6 flex lg:hidden justify-between items-center bg-black sticky top-0 z-50 shadow-[0px_4px_13.5px_1px_rgba(255,255,255,0.08)]">
             <a href="index.html" id="logo" draggable="false" class="w-auto h-auto flex justify-center items-center gap-1 cursor-pointer">
-                <img src="SVG/Logo.svg" alt="Logo" draggable="false" class="w-10 h-auto">
+                <img src="SVG/Logo.svg" alt="CaliperPlus" draggable="false" class="w-10 h-auto">
                 <div id="L-Text" class="w-auto h-auto flex flex-col justify-center items-start gap-1">
-                    <h1 class="text-[9.91px] font-normal font-['Zen_Dots'] leading-3">CaliperPlus</h1>
-                    <h6 class="font-['Ubuntu'] text-[4.58px] font-medium uppercase leading-[5.40px] tracking-wide">YOUR CAR Detailing SHOP</h6>
+                    <span class="text-[9.91px] font-normal font-['Zen_Dots'] leading-3">CaliperPlus</span>
+                    <h6 class="font-['Ubuntu'] text-[4.58px] font-medium uppercase leading-[5.40px] tracking-wide">AUTOMOTIVE WEBSITE CONCEPT</h6>
                 </div>
             </a>
             <details class="relative group">
@@ -108,7 +123,7 @@
                         <a href="Pages/WW.html" draggable="false" class="hover:text-red-700 transition">Wrap Jobs</a>
                         <a href="Pages/DI.html" draggable="false" class="hover:text-red-700 transition">Detailing & Interior Cleaning</a>
                         <a href="Pages/IC.html" draggable="false" class="hover:text-red-700 transition">Insurance Claims</a>
-                        <a href="#" draggable="false" class="hover:text-red-700 transition">Other Services</a>
+                        <span class="hover:text-red-700 transition cursor-pointer">Other Services</span>
                     </ul>
                 </div>
             </details>
@@ -127,44 +142,42 @@
         </div>
 
         <div id="WAW" class="max-w-[1440px] mx-auto w-full h-[20rem] lg:h-[25rem] flex justify-start items-center relative px-6 lg:px-20 py-10 lg:py-0 overflow-hidden reveal">
-            <img src="Images/Servicing-Home-Mobile.png" loading="lazy" draggable="false" class="flex lg:hidden w-full h-full object-contain absolute opacity-40">
+            <img src="Images/Servicing-Home-Mobile.webp" alt="Automotive servicing website design displayed in a mobile layout" loading="lazy" draggable="false" class="flex lg:hidden w-full h-full object-contain absolute opacity-40">
             <div class="w-3/5 hidden lg:flex justify-start items-center relative h-full overflow-hidden">
-                <img src="Images\Servicing-Home.png" loading="lazy" draggable="false" class="w-[36rem] lg:h-full">
+                <img src="Images\Servicing-Home.webp" alt="Automotive servicing website design displayed in a desktop layout" loading="lazy" draggable="false" class="w-[36rem] lg:h-full">
                 <div class="w-[80%] h-full absolute bg-gradient-to-l from-black to-transparent right-0"></div>
             </div>
             <div class="w-full lg:w-2/5 h-full flex flex-col justify-center items-center lg:items-start lg:px-10 gap-4 lg:gap-10 z-20">
-                <h1 class="text-xl lg:text-3xl font-['Zen_Dots']">Who We Are</h1>
+                <h2 class="text-xl lg:text-3xl font-['Zen_Dots']">Who We Are</h2>
                 <h6 class="max-w-[35rem] text-xs lg:text-sm font-normal font-['Inter'] lg:leading-6 md:w-[35rem] lg:w-[27rem] text-center lg:text-left">CaliperPlus is your trusted neighborhood car detailing shop dedicated to delivering precision, protection, and perfection. With a passion for cars and an eye for detail, our expert team transforms your vehicle inside and out, leaving it spotless, protected, and ready to impress.</h6>
             </div>
         </div>
 
         <div id="Our-services" class="max-w-[1440px] mx-auto w-full flex flex-col items-center gap-6 py-16 overflow-hidden  reveal">
-            <h1 class="text-xl lg:text-4xl font-['Zen_Dots']">Our Services</h1>
+            <h2 class="text-xl lg:text-4xl font-['Zen_Dots']">Our Services</h2>
             <div id="Services" class="grid grid-cols-2 lg:grid-cols-4 gap-6 px-6 lg:px-0">
-                <a href="Pages/CG.html" draggable="false"><img src="Images/OS-Home-1.png" loading="lazy" draggable="false" class="service-img hover:scale-105 transition-transform duration-300"></a>
-                <a href="Pages/PPF.html" draggable="false"><img src="Images/OS-Home-2.png" loading="lazy" draggable="false" class="service-img hover:scale-105 transition-transform duration-300"></a>
-                <a href="Pages/WW.html" draggable="false"><img src="Images/OS-Home-3.png" loading="lazy" draggable="false" class="service-img hover:scale-105 transition-transform duration-300"></a>
-                <a href="#" draggable="false"><img src="Images/OS-Home-4.png" loading="lazy" draggable="false" class="service-img hover:scale-105 transition-transform duration-300"></a>
-                <a href="#" draggable="false" class="extra hidden opacity-0 translate-y-6 transition-all duration-500">
-                    <img src="Images/OS-Home-5.png" loading="lazy" draggable="false" class="service-img service-img hover:scale-105 transition-transform duration-300">
-                </a>
+                <a href="Pages/CG.html" draggable="false"><img src="Images/OS-Home-1.webp" alt="Ceramic coating service website design" loading="lazy" draggable="false" class="service-img hover:scale-105 transition-transform duration-300"></a>
+                <a href="Pages/PPF.html" draggable="false"><img src="Images/OS-Home-2.webp" alt="Paint protection film service website design" loading="lazy" draggable="false" class="service-img hover:scale-105 transition-transform duration-300"></a>
+                <a href="Pages/WW.html" draggable="false"><img src="Images/OS-Home-3.webp" alt="Vehicle wrap service website design" loading="lazy" draggable="false" class="service-img hover:scale-105 transition-transform duration-300"></a>
+                <img src="Images/OS-Home-4.webp" alt="Automotive service website design concept" loading="lazy" draggable="false" class="service-img hover:scale-105 transition-transform duration-300 cursor-pointer">
+                <img src="Images/OS-Home-5.webp" alt="Automotive detailing service website design" loading="lazy" draggable="false" class="service-img extra hidden opacity-0 translate-y-6 transition-all duration-500 hover:scale-105 cursor-pointer">
                 <a href="Pages/IC.html" draggable="false" class="extra hidden opacity-0 translate-y-6 transition-all duration-500">
-                    <img src="Images/OS-Home-6.png" loading="lazy" draggable="false" class="service-img hover:scale-105 transition-transform duration-300">
+                    <img src="Images/OS-Home-6.webp" alt="Automotive insurance claims website design" loading="lazy" draggable="false" class="service-img hover:scale-105 transition-transform duration-300">
                 </a>
                 <a href="Pages/BS.html" draggable="false" class="extra hidden opacity-0 translate-y-6 transition-all duration-500">
-                    <img src="Images/OS-Home-7.png" loading="lazy" draggable="false" class="service-img hover:scale-105 transition-transform duration-300">
+                    <img src="Images/OS-Home-7.webp" alt="Car body shop website design" loading="lazy" draggable="false" class="service-img hover:scale-105 transition-transform duration-300">
                 </a>
                 <a href="Pages/DI.html" draggable="false" class="extra hidden opacity-0 translate-y-6 transition-all duration-500">
-                    <img src="Images/OS-Home-8.png" loading="lazy" draggable="false" class="service-img service-img hover:scale-105 transition-transform duration-300">
+                    <img src="Images/OS-Home-8.webp" alt="Car detailing and interior cleaning website design" loading="lazy" draggable="false" class="service-img service-img hover:scale-105 transition-transform duration-300">
                 </a>
             </div>
             <button id="toggleServices" class="w-48 h-10 lg:w-56 lg:h-12 relative rounded-tl rounded-tr-[20.55px] rounded-bl-[20.55px] rounded-br lg:rounded-bl-[5px] lg:rounded-tr-[5px] lg:rounded-tl-[30px] lg:rounded-br-[30px] outline outline-[3px] outline-offset-[-3px] outline-white overflow-hidden text-white text-[12px] lg:text-sx font-normal font-['Zen_Dots'] origin-top-left transition-all duration-300 hover:bg-white hover:text-black">View All Services</button>
         </div>
 
-        <div id="WCC" class="max-w-[1440px] mx-auto w-full h-[18rem] lg:h-[30.6rem] bg-[url('Images/WC-Home-BG.png')] bg-cover lg:bg-contain bg-center flex justify-center lg:justify-start items-center lg:items-center bg-no-repeat relative lg:px-20 overflow-hidden reveal">
+        <div id="WCC" class="max-w-[1440px] mx-auto w-full h-[18rem] lg:h-[30.6rem] bg-[url('Images/WC-Home-BG.webp')] bg-cover lg:bg-contain bg-center flex justify-center lg:justify-start items-center lg:items-center bg-no-repeat relative lg:px-20 overflow-hidden reveal">
             <div class="absolute inset-0 bg-black/80 flex lg:hidden z-10"></div>
             <div class="flex flex-col justify-center items-center lg:justify-start lg:items-start gap-6 lg:gap-10 z-20">
-                <h1 class="text-xl lg:text-4xl font-normal font-['Zen_Dots'] leading-6">Why Choose CaliperPlus?</h1>
+                <h2 class="text-xl lg:text-4xl font-normal font-['Zen_Dots'] leading-6">Why Choose CaliperPlus?</h2>
                 <div class="text-sm font-['Poppins'] leading-10 lg:leading-6">
                     ✅ Professional-Grade Products <br>
                     ✅ Skilled & Certified Technicians <br>
@@ -175,21 +188,21 @@
         </div>
 
         <div id="CE" class="max-w-[1440px] mx-auto w-full h-[40rem] lg:h-[40rem] flex flex-col justify-start items-center gap-6 lg:gap-10 py-10 lg:py-0 px-6 lg:px-44 relative overflow-hidden reveal">
-            <h1 class="text-xl lg:text-4xl font-normal font-['Zen_Dots'] leading-6 relative">Client Experiences</h1>
+            <h2 class="text-xl lg:text-4xl font-normal font-['Zen_Dots'] leading-6 relative">Client Experiences</h2>
             <div id="CE-cards" class="relative w-[22rem] lg:w-[64rem] h-[23rem] -ml-20 lg:ml-20 lg:mx-auto "></div>
             <button id="CE-Button" class="select-none bg-[url('SVG/Arrow.svg')] bg-cover bg-center bg-no-repeat w-[5rem] lg:w-[4.3rem] h-[5rem] lg:h-[4.3rem] absolute z-40 self-end mt-[clamp(16rem,50vw,27.5rem)] lg:mt-96 right-[clamp(50px,calc(50px+(275-50)*(100vw-320px)/(1023-320)),275px)] lg:right-0"></button>
         </div>
         
         <div id="SDC" class="max-w-[1440px] mx-auto w-full h-[20rem] lg:h-[30rem] flex justify-end items-center relative lg:px-24 mt-10 lg:mt-0 mb-10 lg:mb-0 overflow-hidden reveal">
             <div class="w-[60rem] h-80 absolute bg-gradient-to-b from-black to-transparent left-0 z-20 -mt-80 hidden lg:flex"></div>
-            <img src="Images/SDC-Home-BG.png" loading="lazy" draggable="false" class="w-[30rem] lg:w-auto h-auto lg:h-full absolute left-0 z-10 opacity-50 lg:opacity-100">
+            <img src="Images/SDC-Home-BG.webp" loading="lazy" draggable="false" class="w-[30rem] lg:w-auto h-auto lg:h-full absolute left-0 z-10 opacity-50 lg:opacity-100">
             <div class="lg:w-3/5 h-full relative flex flex-col justify-center items-start gap-4 lg:gap-10 px-10 z-30 bg-none">
-                <h1 class="text-xl lg:text-4xl font-normal font-['Zen_Dots'] relative text-center">Stay Detailed with CaliperPlus</h1>
+                <h2 class="text-xl lg:text-4xl font-normal font-['Zen_Dots'] relative text-center">Stay Detailed with CaliperPlus</h1>
                 <div class="w-full flex justify-center gap-8 lg:gap-10 items-center">
-                    <img src="SVG/Instagram.svg" loading="lazy" draggable="false"    class="w-6 lg:w-auto lg:h-auto cursor-pointer">
-                    <img src="SVG/Facebook.svg" loading="lazy" draggable="false"     class="w-6 lg:w-auto lg:h-auto cursor-pointer">
-                    <img src="SVG/Youtube.svg" loading="lazy" draggable="false"      class="w-6 lg:w-auto lg:h-auto cursor-pointer">
-                    <img src="SVG/Twitter.svg" loading="lazy" draggable="false"      class="w-6 lg:w-auto lg:h-auto cursor-pointer">
+                    <img src="SVG/Instagram.svg" alt="Instagram" loading="lazy" draggable="false"    class="w-6 lg:w-auto lg:h-auto cursor-pointer">
+                    <img src="SVG/Facebook.svg" alt="Facebook" loading="lazy" draggable="false"     class="w-6 lg:w-auto lg:h-auto cursor-pointer">
+                    <img src="SVG/Youtube.svg" alt="YouTube" loading="lazy" draggable="false"      class="w-6 lg:w-auto lg:h-auto cursor-pointer">
+                    <img src="SVG/Twitter.svg" alt="Twitter" loading="lazy" draggable="false"      class="w-6 lg:w-auto lg:h-auto cursor-pointer">
                 </div>
             </div>
         </div>
@@ -205,7 +218,7 @@
                         <a href="Pages/WW.html" draggable="false" class="cursor-pointer">Wrap Jobs</a>
                         <a href="Pages/DI.html" draggable="false" class="cursor-pointer">Detailing and Interior cleaning</a>
                         <a href="Pages/IC.html" draggable="false" class="cursor-pointer">Insurance Claims</a>
-                        <a href="#" draggable="false" class="cursor-pointer">Other Services</a>
+                        <span class="cursor-pointer">Other Services</span>
                     </div>
                 </div>
                 <div class="w-60 font-['Inter'] hidden lg:flex flex-col justify-start items-start gap-8 text-sm font-light">
@@ -227,7 +240,7 @@
                             <h5 class="leading-8">Plot No. 142, Industrial Auto Zone Near Western Bypass, Sector 58 Newtown, Mumbai - 400076 Maharashtra, India</h5>
                         </div>
                         <div>
-                            <img src="SVG/Map.svg" loading="lazy" draggable="false">
+                            <img src="SVG/Map.svg" alt="G-Map" loading="lazy" draggable="false">
                         </div>
                     </div>
                 </div>
@@ -246,7 +259,7 @@
                             <h5 class="max-w-[35rem] w-full md:w-[35rem] lg:w-full leading-8 text-center lg:text-left">Plot No. 142, Industrial Auto Zone Near Western Bypass, Sector 58 Newtown, Mumbai - 400076 Maharashtra, India</h5>
                         </div>
                         <div>
-                            <img src="SVG/Map.svg" loading="lazy" draggable="false">
+                            <img src="SVG/Map.svg" alt="G-Map" loading="lazy" draggable="false">
                         </div>
                     </div>
                 </div>
@@ -259,6 +272,6 @@
         <script src="https://cdn.tailwindcss.com"></script>
         <script src="script.js" type="module"></script>
         <script src="ComAnimation.js" type="module"></script>
- 
+
     </body>
 </html>

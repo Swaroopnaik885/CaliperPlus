@@ -134,10 +134,10 @@ document.querySelector("#ServiceForm").addEventListener("submit", async function
 let Ch_Image = document.getElementById("ChangeImage");
 
 let images = [
-  "../Images/OS-Side-BG-1.png",
-  "../Images/OS-Side-BG-2.png",
-  "../Images/OS-Side-BG-3.png",
-  "../Images/OS-Side-BG-4.png"
+  "../Images/OS-Side-BG-1.webp",
+  "../Images/OS-Side-BG-2.webp",
+  "../Images/OS-Side-BG-3.webp",
+  "../Images/OS-Side-BG-4.webp"
 ];
 
 let index = 0;

@@ -32,12 +32,12 @@
 const details = document.getElementById("Hover-Details");
 
 details.addEventListener("mouseenter", () => {
-  details.setAttribute("open", true);
+    details.setAttribute("open", true);
 });
 document.addEventListener("mousedown", (event) => {
-  if (!details.contains(event.target)) {
+    if (!details.contains(event.target)) {
     details.open = false;
-  }
+    }
 });
 
 

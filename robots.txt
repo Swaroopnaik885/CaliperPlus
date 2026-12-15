@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://swaroopnaik885.github.io/CaliperPlus/sitemap.xml

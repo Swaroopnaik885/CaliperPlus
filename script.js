@@ -7,20 +7,20 @@ const nextButton = document.getElementById("CE-Button");
 
 const cardImages = {
   desktop: [
-    "Images/Client-E-1.png",
-    "Images/Client-E-2.png",
-    "Images/Client-E-3.png",
-    "Images/Client-E-4.png",
-    "Images/Client-E-5.png",
-    "Images/Client-E-6.png",
+    "Images/Client-E-1.webp",
+    "Images/Client-E-2.webp",
+    "Images/Client-E-3.webp",
+    "Images/Client-E-4.webp",
+    "Images/Client-E-5.webp",
+    "Images/Client-E-6.webp",
   ],
   mobile: [
-    "Images/Client-E-M-1.png",
-    "Images/Client-E-M-2.png",
-    "Images/Client-E-M-3.png",
-    "Images/Client-E-M-4.png",
-    "Images/Client-E-M-5.png",
-    "Images/Client-E-M-6.png",
+    "Images/Client-E-M-1.webp",
+    "Images/Client-E-M-2.webp",
+    "Images/Client-E-M-3.webp",
+    "Images/Client-E-M-4.webp",
+    "Images/Client-E-M-5.webp",
+    "Images/Client-E-M-6.webp",
   ],
 };
 
@@ -40,6 +40,7 @@ function createCards() {
   images.forEach((src, index) => {
     const img = document.createElement("img");
     img.src = src;
+    img.alt = `Automotive website design showcase image ${index + 1}`;
 
     img.className = `
       absolute top-0 left-[clamp(7rem,40vw,0rem)] lg:-left-20 
