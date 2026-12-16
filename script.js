@@ -66,8 +66,8 @@ function createCards() {
     const img = document.createElement("img");
     img.src = src;
     img.alt = `Automotive website design showcase image ${index + 1}`;
-    img.width = 917;
-    img.height = 361;
+    img.width = 315;
+    img.height = 422;
 
     img.className = `
       absolute top-0 left-[clamp(7rem,40vw,0rem)] lg:-left-20 
