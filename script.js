@@ -1,5 +1,31 @@
-import { animate } from "https://cdn.jsdelivr.net/npm/motion@latest/+esm";
+// Lightweight replacement for Motion's animate()
+function animate(element, properties, options = {}) {
+    const current = getComputedStyle(element);
 
+    const animation = element.animate(
+        [
+            {
+                transform: current.transform,
+                filter: current.filter,
+                opacity: current.opacity
+            },
+            properties
+        ],
+        {
+            duration: (options.duration ?? 0.3) * 1000,
+            easing: options.easing ?? "ease",
+            fill: "forwards"
+        }
+    );
+
+    const finished = animation.finished.then(() => {
+        Object.assign(element.style, properties);
+        animation.cancel();
+    });
+
+    return { finished };
+}
+``
 // Client Experiences Card Stack
 const container = document.getElementById("CE-cards");
 const nextButton = document.getElementById("CE-Button");
