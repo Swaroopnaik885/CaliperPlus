@@ -27,7 +27,6 @@
 })();
 
 
-
 // Hover Details Toggle
 const details = document.getElementById("Hover-Details");
 

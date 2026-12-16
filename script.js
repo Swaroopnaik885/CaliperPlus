@@ -174,11 +174,6 @@ SP.addEventListener("click", () => {
 });
 
 
-
-
-
-
-
 const btn = document.getElementById("toggleServices");
 const extraItems = document.querySelectorAll(".extra");
 
