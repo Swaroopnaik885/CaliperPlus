@@ -137,6 +137,15 @@
                 aspect-ratio: 37 / 48;
                 object-fit: cover;
             }
+            #toggleServices {
+                background-color: #000000;
+                color: #FFFFFF;
+            }
+            
+            #toggleServices:hover {
+                background-color: #FFFFFF;
+                color: #000000;
+            }
         </style>
 
         <script type="application/ld+json">
@@ -164,7 +173,7 @@
                 </a>
                 <div class="w-auto h-auto flex justify-center items-center gap-16 font-['Ubuntu'] text-sm font-medium">
                     <details id="Hover-Details" class="w-auto h-auto relative list-none text-center group flex justify-center items-center">
-                        <summary class="w-auto h-auto relative list-none flex justify-center items-center gap-2 cursor-pointer min-h-[44px] inline-flex items-center">
+                        <summary class="w-auto min-w-[44px] min-h-[44px] relative list-none inline-flex justify-center items-center gap-2 cursor-pointer">
                             <h2 class="uppercase font-medium tracking-wider hover:text-red-700">Our Services</h2>
                             <svg xmlns="http://www.w3.org/2000/svg" class="transition-transform duration-200 group-open:rotate-180" width="12" height="12" viewBox="0 0 16 16"><path fill="#fff" fill-rule="non-zero" d="M13.069 5.157L8.384 9.768a.546.546 0 0 1-.768 0L2.93 5.158a.55.55 0 0 0-.771 0a.53.53 0 0 0 0 .759l4.684 4.61a1.65 1.65 0 0 0 2.312 0l4.684-4.61a.53.53 0 0 0 0-.76a.55.55 0 0 0-.771 0"/></svg>
                         </summary>
@@ -193,7 +202,7 @@
                     </div>
                 </a>
                 <details class="relative group list-none">
-                    <summary class="list-none cursor-pointer flex items-center justify-center p-2 rounded-xl">
+                    <summary class="list-none cursor-pointer flex items-center justify-center min-w-[44px] min-h-[44px] p-2 rounded-xl">
                         <img src="SVG/Hamburgers.svg" alt="Open services menu" width="24" height="24" draggable="false">
                     </summary>
                     <div class="absolute top-12 -right-6 self-center w-[100vw] bg-black text-white shadow-2xl p-8 flex flex-col justify-center items-center gap-3 animate-[fadeIn_0.5s_ease-in-out]">
