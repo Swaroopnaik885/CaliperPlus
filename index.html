@@ -218,17 +218,21 @@
         </header>
 
         <main>
-            <div id="Hero-Section" class="max-w-[1440px] mx-auto w-full xl:w-[90%] h-[25rem] lg:h-[46rem] px-6 lg:px-24 xl:px-8 bg-[url('Images/Video-Project.gif')] bg-cover bg-[position:70%_center] lg:bg-center flex justify-center lg:justify-start items-center bg-no-repeat relative overflow-hidden" fetchpriority="high">
-                <div class="w-64 h-full absolute bg-gradient-to-l from-black to-transparent right-0 hidden lg:block"></div>
-                <div class="max-w-[35rem] w-full md:w-[35rem] lg:w-[28.75rem] flex flex-col justify-center items-start gap-4 lg:gap-10 lg:mt-10 z-20">
+            <section id="Hero-Section" class="max-w-[1440px] mx-auto w-full xl:w-[90%] h-[25rem] lg:h-[46rem] px-6 lg:px-24 xl:px-8 flex justify-center lg:justify-start items-center bg-[#0F0F0F] relative isolate overflow-hidden">
+                <video class="absolute inset-0 z-20 w-full h-full object-cover object-[70%_center] lg:object-center" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1" disablepictureinpicture>
+                    <source src="./Images/Video-Project.webm" type="video/webm">
+                </video>
+                <div class="absolute inset-0 z-10 bg-black/35 pointer-events-none"></div>
+                <div class="w-64 h-full absolute bg-gradient-to-l from-black to-transparent right-0 hidden lg:block z-10 pointer-events-none"></div>
+                <div class="max-w-[35rem] w-full md:w-[35rem] lg:w-[28.75rem] flex flex-col justify-center items-start gap-4 lg:gap-10 lg:mt-10 relative z-20">
                     <h1 class="text-xl lg:text-3xl font-['Zen_Dots'] w-full text-center lg:text-left">Restore. Protect. Shine.</h1>
-                    <p class="text-xs lg:text-sm font-['Poppins'] tracking-wide text-center lg:text-left">At CaliperPlus, we bring showroom-quality detailing to your driveway. From deep cleaning to ceramic coating, your car gets the care it deserves.CaliperPlus delivers premium detailing, from spotless cleaning to lasting ceramic protection. Your car, treated like new.</p>
+                    <p class="text-xs lg:text-sm font-['Poppins'] tracking-wide text-center lg:text-left">At CaliperPlus, we bring showroom-quality detailing to your driveway. From deep cleaning to ceramic coating, your car gets the care it deserves. CaliperPlus delivers premium detailing, from spotless cleaning to lasting ceramic protection. Your car, treated like new.</p>
                     <div id="Hero-Btns" class="w-full flex gap-2 justify-center items-center">
                         <button id="SP-btn" aria-label="Service Booking" class="w-36 lg:w-56 h-10 lg:h-12 relative rounded-tl-[5px] lg:rounded-tl-[5px] rounded-br-[5px] lg:rounded-br-[5px] rounded-tr-[16px] lg:rounded-tr-[30px] rounded-bl-[16px] lg:rounded-bl-[30px] outline outline-[3px] outline-offset-[-3px] outline-red-700 overflow-hidden text-red-700 text-[10.5px] lg:text-xs font-normal font-['Zen_Dots'] transition hover:bg-red-700 hover:text-black">Book a Service</button>
-                        <button id="EOP-btn" aria-label="Packages" class="w-36 lg:w-56 h-10 lg:h-12 relative rounded-bl-[5px] lg:rounded-bl-[5px] rounded-tr-[5px] lg:rounded-tr-[5px] rounded-tl-[16px] lg:rounded-tl-[30px] rounded-br-[16px] lg:rounded-br-[30px] outline outline-1 outline-offset-[-1px] outline-white overflow-hidden text-black text-[10.5px] lg:text-xs font-normal font-['Zen_Dots'] origin-top-left bg-white ">Explore Our Packages</button>
+                        <button id="EOP-btn" aria-label="Packages" class="w-36 lg:w-56 h-10 lg:h-12 relative rounded-bl-[5px] lg:rounded-bl-[5px] rounded-tr-[5px] lg:rounded-tr-[5px] rounded-tl-[16px] lg:rounded-tl-[30px] rounded-br-[16px] lg:rounded-br-[30px] outline outline-1 outline-offset-[-1px] outline-white overflow-hidden text-black text-[10.5px] lg:text-xs font-normal font-['Zen_Dots'] origin-top-left bg-white">Explore Our Packages</button>
                     </div>
                 </div>
-            </div>
+            </section>
 
             <div id="WAW" class="max-w-[1440px] mx-auto w-full h-[20rem] lg:h-[25rem] flex justify-start items-center relative px-6 lg:px-20 py-10 lg:py-0 overflow-hidden reveal">
                 <img src="Images/Servicing-Home-Mobile.webp" alt="Automotive servicing website design displayed in a mobile layout" draggable="false" width="272" height="277" class="flex lg:hidden w-full h-full object-contain absolute opacity-40">
