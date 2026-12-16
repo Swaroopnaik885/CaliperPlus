@@ -25,7 +25,7 @@ function animate(element, properties, options = {}) {
 
     return { finished };
 }
-``
+
 // Client Experiences Card Stack
 const container = document.getElementById("CE-cards");
 const nextButton = document.getElementById("CE-Button");
