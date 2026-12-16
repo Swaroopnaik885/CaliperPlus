@@ -1,30 +1,47 @@
 // Section Reveal Animation
+
+// Section Reveal Animation using IntersectionObserver
 (() => {
     const elements = document.querySelectorAll(".reveal");
-    const easeOutQuart = (t) => 1 - Math.pow(1 - t, 4);
-    const clamp = (value, min, max) => Math.min(Math.max(value, min), max);
-    const update = () => {
-        const viewportHeight = window.innerHeight;
-        const viewportCenter = viewportHeight / 2;
-        elements.forEach(el => {
-            const rect = el.getBoundingClientRect();
-            const elementCenter = rect.top + rect.height / 3.5;
-            const start = viewportHeight * 1.25;
-            const end = viewportCenter * 0.8;
-            let progress = (start - elementCenter) / (start - end);
-            progress = clamp(progress, 0, 1);
-            const eased = easeOutQuart(progress);
-            el.style.opacity = eased;
-            el.style.transform = `
-                translateY(${60 - 60 * eased}px)
-                scale(${0.95 + 0.05 * eased})
-            `;
-            el.style.filter = `blur(${10 - 10 * eased}px)`;
+
+    const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const element = entry.target;
+
+                element.animate(
+                    [
+                        {
+                            opacity: 0,
+                            transform: "translateY(60px) scale(0.95)",
+                            filter: "blur(10px)"
+                        },
+                        {
+                            opacity: 1,
+                            transform: "translateY(0) scale(1)",
+                            filter: "blur(0px)"
+                        }
+                    ],
+                    {
+                        duration: 900,
+                        easing: "cubic-bezier(0.25, 1, 0.5, 1)",
+                        fill: "forwards"
+                    }
+                );
+
+                observer.unobserve(element);
+            }
         });
-        requestAnimationFrame(update);
-    };
-    requestAnimationFrame(update);
+    }, {
+        threshold: 0.1,
+        rootMargin: "0px 0px -50px 0px"
+    });
+
+    elements.forEach(element => {
+        observer.observe(element);
+    });
 })();
+
 
 
 // Hover Details Toggle
