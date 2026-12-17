@@ -181,7 +181,7 @@
         <main>
         <div id="Hero-Section" class="max-w-[1440px] mx-auto w-full h-auto flex justify-end items-start gap-4 relative px-6 lg:px-0">
             <div id="C-images" class="w-1/2 hidden lg:block fixed left-0 top-[25px] overflow-hidden" style="height: calc(100vh - 25px); max-width: calc(50vw - 12px);">
-                <img id="ChangeImage" src="../Images/OS-Side-BG-1.webp" alt="Multiple Car Images" draggable="false" width="1104" height="1200" class="w-full lg:h-full object-cover object-center z-0 transition-all duration-700 ease-in-out opacity-100 scale-100">
+                <img id="ChangeImage" src="../Images/OS-Side-BG-1.webp" alt="Multiple Car Images" draggable="false" width="1104" height="1200" class="w-full lg:h-full object-cover object-center z-0 transition-all duration-700 ease-in-out opacity-100 scale-100" fetchpriority="high">
             </div>
             <div class="w-36 h-full absolute bg-gradient-to-l from-black to-transparent left-[calc(40vw-0px)] self-start"></div>
             <div id="Form" class="w-full lg:w-1/2 h-auto flex flex-col justify-center items-center lg:pr-24 gap-6 my-10 relative">
@@ -233,8 +233,8 @@
                         <input type="text" aria-label="serviceRequired" name="serviceRequired" id="ServiceRequired" required placeholder="" class="w-full h-10 bg-transparent border-[1px] border-white text-white p-2 rounded-sm [&:user-invalid]:border-red-700 outline-none focus:outline-none focus:ring-0">
                     </div>
                     <div id="comments" class="w-full flex flex-col justify-center items-start gap-2">
-                        <p class="">Comments<span class="text-red-700">*</span></p>
-                        <textarea type="text" name="comment" id="Comments" required class="resize-none w-full h-24 bg-transparent border-[1px] border-white text-white p-2 rounded-sm"></textarea>
+                        <p class="">Comments< class="text-red-700">*</  span></p>
+                        <textarea type="text" aria-label="comments" name="comment" id="Comments" required class="resize-none w-full h-24 bg-transparent border-[1px] border-white text-white p-2 rounded-sm"></textarea>
                     </div>
                     <button type="submit" id="SubmitButton" aria-label="Enquiry SubmitButton" class="w-40 h-10 mt-4 self-center lg:self-start relative rounded-tl-[5px] rounded-br-[5px] rounded-tr-[30px] rounded-bl-[30px] outline outline-[3px] outline-offset-[-3px] outline-red-700 overflow-hidden text-red-700 text-xs font-normal font-['Zen_Dots'] transition hover:bg-red-700 hover:text-black">SUBMIT</button>
                 </form>
