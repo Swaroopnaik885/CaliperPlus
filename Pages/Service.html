@@ -99,6 +99,17 @@
             .scrollbar-hide::-webkit-scrollbar {
               display: none;             /* Chrome, Safari */
             }
+            #Form {
+                min-height: 1050px; /* Based on the measured height in the trace */
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+            }
+            @media (min-width: 1024px) {
+                #Form {
+                    width: 50%;
+                }
+            }
         </style>
 
         <script type="application/ld+json">
