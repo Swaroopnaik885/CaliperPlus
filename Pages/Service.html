@@ -181,7 +181,7 @@
         <main>
         <div id="Hero-Section" class="max-w-[1440px] mx-auto w-full h-auto flex justify-end items-start gap-4 relative px-6 lg:px-0">
             <div id="C-images" class="w-1/2 hidden lg:block fixed left-0 top-[25px] overflow-hidden" style="height: calc(100vh - 25px); max-width: calc(50vw - 12px);">
-                <img id="ChangeImage" src="../Images/OS-Side-BG-1.webp" alt="Multiple Car Images" draggable="false" class="w-full lg:h-full object-cover object-center z-0 transition-all duration-700 ease-in-out opacity-100 scale-100">
+                <img id="ChangeImage" src="../Images/OS-Side-BG-1.webp" alt="Multiple Car Images" draggable="false" width="1104" height="1200" class="w-full lg:h-full object-cover object-center z-0 transition-all duration-700 ease-in-out opacity-100 scale-100">
             </div>
             <div class="w-36 h-full absolute bg-gradient-to-l from-black to-transparent left-[calc(40vw-0px)] self-start"></div>
             <div id="Form" class="w-full lg:w-1/2 h-auto flex flex-col justify-center items-center lg:pr-24 gap-6 my-10 relative">
@@ -194,43 +194,43 @@
                 <form action="" id="ServiceForm" class="max-w-[35rem] w-full flex flex-col justify-center items-start gap-4 text-sm font-medium font-['Poppins'] uppercase leading-4 tracking-wide">
                     <div id="name" class="w-full flex flex-col justify-center items-start gap-2">
                         <p class="">NAME<span class="text-red-700">*</span></p>
-                        <input type="text" name="name" id="Fname" required pattern="^[A-Za-z. ]+$" placeholder="" class="w-full bg-transparent border-[1px] border-white text-white p-2 rounded-sm [&:focus:invalid:not(:placeholder-shown)]:border-red-700 outline-none focus:outline-none focus:ring-0">
+                        <input type="text" aria-label="name" name="name" id="Fname" required pattern="^[A-Za-z. ]+$" placeholder="" class="w-full bg-transparent border-[1px] border-white text-white p-2 rounded-sm [&:focus:invalid:not(:placeholder-shown)]:border-red-700 outline-none focus:outline-none focus:ring-0">
                     </div>
                     <div id="email" class="w-full flex flex-col justify-center items-start gap-2">
                         <p class="">Email<span class="text-red-700">*</span></p>
-                        <input type="email" name="email" id="Email" required pattern="^[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}$" placeholder="" class="w-full bg-transparent border-[1px] border-white text-white p-2 rounded-sm [&:focus:invalid:not(:placeholder-shown)]:border-red-700 outline-none focus:outline-none focus:ring-0 ">
+                        <input type="email" aria-label="email" name="email" id="Email" required pattern="^[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}$" placeholder="" class="w-full bg-transparent border-[1px] border-white text-white p-2 rounded-sm [&:focus:invalid:not(:placeholder-shown)]:border-red-700 outline-none focus:outline-none focus:ring-0 ">
                     </div>
                     <div id="phone" class="w-full flex flex-col justify-center items-start gap-2">
                         <p class="">Phone<span class="text-red-700">*</span></p>
-                        <input type="tel" name="phone" id="Phone" maxlength="10" required pattern="[0-9]{10}" placeholder="" class="w-full bg-transparent border-[1px] border-white text-white p-2 rounded-sm [&:focus:invalid:not(:placeholder-shown)]:border-red-700 outline-none focus:outline-none focus:ring-0">
+                        <input type="tel" aria-label="phone" name="phone" id="Phone" maxlength="10" required pattern="[0-9]{10}" placeholder="" class="w-full bg-transparent border-[1px] border-white text-white p-2 rounded-sm [&:focus:invalid:not(:placeholder-shown)]:border-red-700 outline-none focus:outline-none focus:ring-0">
                     </div>
                     <div id="state" class="w-full flex flex-col justify-center items-start gap-2">
                         <p class="">State/UT:<span class="text-red-700">*</span></p>
-                        <input type="text" name="state" id="State" required pattern="^[A-Za-z\s]+$"  placeholder="" class="w-full bg-transparent border-[1px] border-white text-white p-2 rounded-sm [&:focus:invalid:not(:placeholder-shown)]:border-red-700 outline-none focus:outline-none focus:ring-0">
+                        <input type="text" aria-label="state" name="state" id="State" required pattern="^[A-Za-z\s]+$"  placeholder="" class="w-full bg-transparent border-[1px] border-white text-white p-2 rounded-sm [&:focus:invalid:not(:placeholder-shown)]:border-red-700 outline-none focus:outline-none focus:ring-0">
                     </div>
                     <div id="city" class="w-full flex flex-col justify-center items-start gap-2">
                         <p class="">City<span class="text-red-700">*</span></p>
-                        <input type="text" name="city" id="City" required pattern="^[A-Za-z\s]+$" placeholder="" class="w-full bg-transparent border-[1px] border-white text-white p-2 rounded-sm [&:focus:invalid:not(:placeholder-shown)]:border-red-700 outline-none focus:outline-none focus:ring-0">
+                        <input type="text" aria-label="city" name="city" id="City" required pattern="^[A-Za-z\s]+$" placeholder="" class="w-full bg-transparent border-[1px] border-white text-white p-2 rounded-sm [&:focus:invalid:not(:placeholder-shown)]:border-red-700 outline-none focus:outline-none focus:ring-0">
                     </div>
                     <div id="pinCode" class="w-full flex flex-col justify-center items-start gap-2">
                         <p class="">Pin Code<span class="text-red-700">*</span></p>
-                        <input type="text" name="pinCode" id="PinCode" maxlength="6" required pattern="[0-9]{6}" placeholder="" class="w-full bg-transparent border-[1px] border-white text-white p-2 rounded-sm [&:focus:invalid:not(:placeholder-shown)]:border-red-700 outline-none focus:outline-none focus:ring-0">
+                        <input type="text" aria-label="pincode" name="pinCode" id="PinCode" maxlength="6" required pattern="[0-9]{6}" placeholder="" class="w-full bg-transparent border-[1px] border-white text-white p-2 rounded-sm [&:focus:invalid:not(:placeholder-shown)]:border-red-700 outline-none focus:outline-none focus:ring-0">
                     </div>
                     <div id="vrn" class="w-full flex flex-col justify-center items-start gap-2">
                         <p class="">Vehicle Registration Number<span class="text-red-700">*</span></p>
-                        <input type="text" name="VRN" id="VRN" maxlength="10" required pattern=".{10}" placeholder="" class="w-full bg-transparent border-[1px] border-white text-white p-2 rounded-sm [&:focus:invalid:not(:placeholder-shown)]:border-red-700 outline-none focus:outline-none focus:ring-0">
+                        <input type="text" aria-label="vrn" name="VRN" id="VRN" maxlength="10" required pattern=".{10}" placeholder="" class="w-full bg-transparent border-[1px] border-white text-white p-2 rounded-sm [&:focus:invalid:not(:placeholder-shown)]:border-red-700 outline-none focus:outline-none focus:ring-0">
                     </div>
                     <div id="carMake" class="w-full flex flex-col justify-center items-start gap-2">
                         <p class="">Car Make<span class="text-red-700">*</span></p>
-                        <input type="text" name="carMake" id="CarMake" required placeholder="" class="w-full bg-transparent border-[1px] border-white text-white p-2 rounded-sm [&:user-invalid]:border-red-700 outline-none focus:outline-none focus:ring-0">
+                        <input type="text" aria-label="carMake" name="carMake" id="CarMake" required placeholder="" class="w-full bg-transparent border-[1px] border-white text-white p-2 rounded-sm [&:user-invalid]:border-red-700 outline-none focus:outline-none focus:ring-0">
                     </div>
                     <div id="carModel" class="w-full flex flex-col justify-center items-start gap-2">
                         <p class="">Car Model Name<span class="text-red-700">*</span></p>
-                        <input type="text" name="carModel" id="CarModel" required placeholder="" class="w-full bg-transparent border-[1px] border-white text-white p-2 rounded-sm [&:user-invalid]:border-red-700 outline-none focus:outline-none focus:ring-0">
+                        <input type="text" aria-label="carModel" name="carModel" id="CarModel" required placeholder="" class="w-full bg-transparent border-[1px] border-white text-white p-2 rounded-sm [&:user-invalid]:border-red-700 outline-none focus:outline-none focus:ring-0">
                     </div>
                     <div id="serviceRequired" class="w-full flex flex-col justify-center items-start gap-2">
                         <p class="">Services Required<span class="text-red-700">*</span></p>
-                        <input type="text" name="serviceRequired" id="ServiceRequired" required placeholder="" class="w-full h-10 bg-transparent border-[1px] border-white text-white p-2 rounded-sm [&:user-invalid]:border-red-700 outline-none focus:outline-none focus:ring-0">
+                        <input type="text" aria-label="serviceRequired" name="serviceRequired" id="ServiceRequired" required placeholder="" class="w-full h-10 bg-transparent border-[1px] border-white text-white p-2 rounded-sm [&:user-invalid]:border-red-700 outline-none focus:outline-none focus:ring-0">
                     </div>
                     <div id="comments" class="w-full flex flex-col justify-center items-start gap-2">
                         <p class="">Comments<span class="text-red-700">*</span></p>

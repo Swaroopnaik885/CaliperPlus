@@ -111,26 +111,7 @@ document.querySelector("#ServiceForm").addEventListener("submit", async function
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+// Image Changing
 let Ch_Image = document.getElementById("ChangeImage");
 
 let images = [
