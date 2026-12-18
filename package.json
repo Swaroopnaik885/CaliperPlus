@@ -1,0 +1,22 @@
+{
+  "name": "caliperplus",
+  "version": "1.0.0",
+  "description": "CaliperPlus is a modern and responsive car detailing business website designed to showcase vehicle detailing services, improve customer engagement, and provide an easy enquiry system.",
+  "main": "ComAnimation.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Swaroopnaik885/CaliperPlus.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Swaroopnaik885/CaliperPlus/issues"
+  },
+  "homepage": "https://github.com/Swaroopnaik885/CaliperPlus#readme",
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
