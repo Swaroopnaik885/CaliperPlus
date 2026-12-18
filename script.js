@@ -175,26 +175,30 @@ SP.addEventListener("click", () => {
 
 
 const btn = document.getElementById("toggleServices");
-const extraItems = document.querySelectorAll(".extra");
+const services = document.getElementById("Services");
+const extraItems = services.querySelectorAll(".extra");
 
 let isOpen = false;
 
 btn.addEventListener("click", () => {
-  isOpen = !isOpen;
+    isOpen = !isOpen;
 
-  extraItems.forEach(item => {
-      if (isOpen) {
-          item.classList.remove("hidden");
-          setTimeout(() => {
-              item.classList.remove("opacity-0", "translate-y-6");
-          }, 50);
-      } else {
-          item.classList.add("opacity-0", "translate-y-6");
-          setTimeout(() => {
-              item.classList.add("hidden");
-          }, 500);
-      }
-  });
+    extraItems.forEach(item => {
+        if (isOpen) {
+            item.classList.remove("hidden");
 
-  btn.innerText = isOpen ? "Show Less" : "View All Services";
+            requestAnimationFrame(() => {
+                item.classList.remove("opacity-0", "translate-y-6");
+            });
+        } else {
+            item.classList.add("opacity-0", "translate-y-6");
+
+            setTimeout(() => {
+                item.classList.add("hidden");
+            }, 500);
+        }
+    });
+
+    btn.innerText = isOpen ? "Show Less" : "View All Services";
+    btn.setAttribute("aria-expanded", String(isOpen));
 });

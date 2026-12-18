@@ -32,6 +32,7 @@
         <link rel="stylesheet" href="assets/tailwind.css">
 
         <link rel="icon" type="image.webp" href="SVG/Logo.svg">
+        <link rel="preload" href="Images/Video-Project.webm" as="video" type="video/webm" fetchpriority="high">
         
         <link rel="preload" href="Fonts/Inter18pt-Regular.woff2" as="font" type="font/woff2" crossorigin>
         <link rel="preload" href="Fonts/Inter18pt-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
@@ -227,7 +228,7 @@
         <main>
             <section id="Hero-Section" class="max-w-[1440px] mx-auto w-full xl:w-[90%] h-[25rem] lg:h-[46rem] px-6 lg:px-24 xl:px-8 flex justify-center lg:justify-start items-center bg-[#0F0F0F] relative isolate overflow-hidden">
                 <video class="absolute inset-0 z-20 w-full h-full object-cover object-[70%_center] lg:object-center" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1" disablepictureinpicture fetchpriority="high">
-                    <source src="./Images/Video-Project.webm" type="video/webm" fetchpriority="high">
+                    <source src="./Images/Video-Project.webm" type="video/webm">
                 </video>
                 <div class="absolute inset-0 z-10 bg-black/35 pointer-events-none"></div>
                 <div class="w-64 h-full absolute bg-gradient-to-l from-black to-transparent right-0 hidden lg:block z-10 pointer-events-none"></div>
@@ -259,8 +260,10 @@
                     <a href="Pages/CG.html" draggable="false"><img src="Images/OS-Home-1.webp" alt="Ceramic coating service website design" fetchpriority="high"width="222" height="288" draggable="false" decoding="async" class="service-img hover:scale-105 transition-transform duration-300"></a>
                     <a href="Pages/PPF.html" draggable="false"><img src="Images/OS-Home-2.webp" alt="Paint protection film service website design" fetchpriority="high"width="222" height="288" draggable="false" decoding="async" class="service-img hover:scale-105 transition-transform duration-300"></a>
                     <a href="Pages/WW.html" draggable="false"><img src="Images/OS-Home-3.webp" alt="Vehicle wrap service website design" fetchpriority="high"width="222" height="288" draggable="false" decoding="async" class="service-img hover:scale-105 transition-transform duration-300"></a>
-                    <img src="Images/OS-Home-4.webp" alt="Automotive service website design concept" width="222" height="288" draggable="false" fetchpriority="high"decoding="async" class="service-img hover:scale-105 transition-transform duration-300 cursor-pointer">
-                    <img src="Images/OS-Home-5.webp" alt="Automotive detailing service website design" width="222" height="288" draggable="false" fetchpriority="high"decoding="async" class="service-img extra hidden opacity-0 translate-y-6 transition-all duration-500 hover:scale-105 cursor-pointer">
+                    <a href="#" draggable="false"><img src="Images/OS-Home-4.webp" alt="Automotive service website design concept" width="222" height="288" draggable="false" fetchpriority="high"decoding="async" class="service-img hover:scale-105 transition-transform duration-300 cursor-pointer"></a>
+                    <a href="#" draggable="false" class="extra hidden opacity-0 translate-y-6 transition-all duration-500">
+                        <img src="Images/OS-Home-5.webp" alt="Automotive detailing service website design" width="222" height="288" draggable="false" fetchpriority="high"decoding="async" class="service-img hover:scale-105 transition-transform duration-300">
+                    </a>
                     <a href="Pages/IC.html" draggable="false" class="extra hidden opacity-0 translate-y-6 transition-all duration-500">
                         <img src="Images/OS-Home-6.webp" alt="Automotive insurance claims website design" width="222" height="288" draggable="false" fetchpriority="high"decoding="async" class="service-img hover:scale-105 transition-transform duration-300">
                     </a>
