@@ -32,7 +32,7 @@
         <link rel="stylesheet" href="assets/tailwind.css">
 
         <link rel="icon" type="image.webp" href="SVG/Logo.svg">
-        <link rel="preload" href="Images/Video-Project.webm" as="video" type="video/webm" fetchpriority="high">
+        <link rel="preload" href="Images/Video-Project.webm" as="videos" type="video/webm" fetchpriority="high">
         
         <link rel="preload" href="Fonts/Inter18pt-Regular.woff2" as="font" type="font/woff2" crossorigin>
         <link rel="preload" href="Fonts/Inter18pt-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
@@ -147,6 +147,13 @@
             #toggleServices:hover {
                 background-color: #FFFFFF;
                 color: #000000;
+            }
+            #WCC {
+                background: url('/Images/WC-Home-BG.webp');
+            }
+            #CE-Button {
+                background: url('/SVG/Arrow.svg');
+                background-size: cover;
             }
         </style>
 
@@ -277,7 +284,7 @@
                 <button id="toggleServices" aria-label="Reveals Services" class="w-48 h-11 lg:w-56 lg:h-12 relative rounded-tl rounded-tr-[20.55px] rounded-bl-[20.55px] rounded-br lg:rounded-bl-[5px] lg:rounded-tr-[5px] lg:rounded-tl-[30px] lg:rounded-br-[30px] outline outline-[3px] outline-offset-[-3px] outline-white overflow-hidden bg-black text-white text-[12px] lg:text-sx font-normal font-['Zen_Dots'] origin-top-left transition-all duration-300 hover:bg-white hover:text-black">View All Services</button>
             </div>
 
-            <div id="WCC" class="max-w-[1440px] mx-auto w-full h-[18rem] lg:h-[30.6rem] bg-[url('Images/WC-Home-BG.webp')] bg-cover lg:bg-contain bg-center flex justify-center lg:justify-start items-center lg:items-center bg-no-repeat relative lg:px-20 overflow-hidden reveal">
+            <div id="WCC" class="max-w-[1440px] mx-auto w-full h-[18rem] lg:h-[30.6rem] bg-cover lg:bg-contain bg-center flex justify-center lg:justify-start items-center lg:items-center bg-no-repeat relative lg:px-20 overflow-hidden reveal">
                 <div class="absolute inset-0 bg-black/80 flex lg:hidden z-10"></div>
                 <div class="flex flex-col justify-center items-center lg:justify-start lg:items-start gap-6 lg:gap-10 z-20">
                     <p class="text-xl lg:text-4xl font-normal font-['Zen_Dots'] leading-6">Why Choose CaliperPlus?</p>
@@ -292,8 +299,8 @@
 
             <div id="CE" class="max-w-[1440px] mx-auto w-full h-[22.5rem] md:h-[35rem] lg:h-[40rem] flex flex-col justify-start items-center gap-6 lg:gap-10 py-10 lg:py-0 px-6 lg:px-44 relative overflow-hidden reveal">
                 <p class="text-xl lg:text-4xl font-normal font-['Zen_Dots'] leading-6 relative">Client Experiences</p>
-                <div id="CE-cards" class="relative w-[22rem] lg:w-[64rem] h-[23rem] -ml-20 lg:ml-20 lg:mx-auto "></div>
-                <button id="CE-Button" aria-label="Shows client experiences" class="select-none bg-[url('SVG/Arrow.svg')] bg-cover bg-center bg-no-repeat w-[5rem] lg:w-[4.3rem] h-[5rem] lg:h-[4.3rem] absolute z-40 self-end mt-[clamp(16rem,50vw,27.5rem)] lg:mt-96 right-[clamp(50px,calc(50px+(275-50)*(100vw-320px)/(1023-320)),275px)] lg:right-0"></button>
+                <div id="CE-cards" class="relative w-[22rem] lg:w-[64rem] h-[23rem] -ml-20 lg:ml-20 lg:mx-auto z-0"></div>
+                <button id="CE-Button" aria-label="Shows client experiences" class="select-non bg-center bg-no-repeat w-[5rem] lg:w-[7rem] h-[5rem] lg:h-[7rem] absolute z-40 self-end mt-[clamp(16rem,50vw,27.5rem)] lg:mt-96 right-[clamp(50px,calc(50px+(275-50)*(100vw-320px)/(1023-320)),275px)]"></button>
             </div>
 
             <div id="SDC" class="max-w-[1440px] mx-auto w-full h-[20rem] lg:h-[30rem] flex justify-end items-center relative lg:px-24 mt-10 lg:mt-0 mb-10 lg:mSVG/Instagram.svgb-0 overflow-hidden reveal">
