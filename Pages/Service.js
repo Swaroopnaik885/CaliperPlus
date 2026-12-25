@@ -137,6 +137,6 @@ setInterval(() => {
     Ch_Image.classList.remove("opacity-0", "scale-110");
     Ch_Image.classList.add("opacity-100", "scale-100");
 
-  }, 400); // match duration-700
+  }, 500); // match duration-700
 
 }, 5000); // change every 4 seconds
