@@ -92,12 +92,19 @@
                 --font-ubuntu: "Ubuntu", sans-serif;
                 --font-poppins: "Poppins", sans-serif;
             }
-            .scrollbar-hide {
-                -ms-overflow-style: none;
-                scrollbar-width: none;
+            .reveal {
+                opacity: 0;
+                transform: translateY(60px) scale(0.95);
+                filter: blur(10px);
+                will-change: transform, opacity, filter;
             }
-            .scrollbar-hide::-webkit-scrollbar {
-                display: none;
+            #review:nth-child(1) {
+                background: url("../Images/CG-YT-review.webp") no-repeat center center;
+                background-size: cover;
+            }
+            #review:nth-child(2) {
+                background: url("../Images/CG-YT-review-1.webp") no-repeat center center;
+                background-size: cover;
             }
         </style>    
 
@@ -276,7 +283,7 @@
             <div id="YouTube-section" class="max-w-[1440px] mx-auto w-full h-auto flex flex-col justify-start items-center gap-10 py-10 lg:py-20 px-6 lg:px-0 reveal">
                 <p class="max-w-[35rem] lg:max-w-[80%] lg:w-[80%] text-center text-lg lg:text-3xl font-['Zen_Dots'] lg:leading-[3rem]">Take a quick look at how we transform and protect your vehicle.</p>
                 <div id="youtube-review" class="flex gap-10 flex-wrap justify-center items-center">
-                    <div id="review" class="w-80 lg:w-96 h-56 lg:h-60 flex justify-center items-center bg-white rounded-[1rem]">
+                    <div id="review" class="w-80 lg:w-96 h-56 lg:h-60 flex justify-center items-center rounded-[1rem]">
                         <img src="../SVG/Youtube-red.svg" alt="Youtube" draggable="false" class="w-16 h-auto">
                     </div>
                     <div id="review" class="w-80 lg:w-96 h-56 lg:h-60 flex justify-center items-center bg-white rounded-[1rem]">

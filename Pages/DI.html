@@ -92,12 +92,19 @@
                 --font-ubuntu: "Ubuntu", sans-serif;
                 --font-poppins: "Poppins", sans-serif;
             }
-            .scrollbar-hide {
-                -ms-overflow-style: none;
-                scrollbar-width: none;
+            .reveal {
+                opacity: 0;
+                transform: translateY(60px) scale(0.95);
+                filter: blur(10px);
+                will-change: transform, opacity, filter;
             }
-            .scrollbar-hide::-webkit-scrollbar {
-                display: none;
+            #review:nth-child(1) {
+                background: url("../Images/DI-YT-review.webp") no-repeat center center;
+                background-size: cover;
+            }
+            #review:nth-child(2) {
+                background: url("../Images/DI-YT-review-1.webp") no-repeat center center;
+                background-size: cover;
             }
         </style>
 

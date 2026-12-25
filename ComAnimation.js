@@ -1,5 +1,3 @@
-// Section Reveal Animation
-
 // Section Reveal Animation using IntersectionObserver
 (() => {
     const elements = document.querySelectorAll(".reveal");
