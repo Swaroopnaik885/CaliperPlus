@@ -1,0 +1,49 @@
+
+# CaliperPlus
+
+> CaliperPlus is a fictional automotive website design concept and frontend development portfolio project. It demonstrates a multi-page automotive website interface, responsive layouts, service-page concepts, and interactive frontend elements.
+
+## Project overview
+
+- Project name: CaliperPlus
+- Project type: Automotive website design concept
+- Purpose: Showcase website design and frontend development capabilities.
+- Target audience: Website designers, frontend developers, UI/UX designers, and automotive businesses researching website design inspiration.
+- Market: Global
+- Status: Portfolio / demonstration project, not a real automotive service provider.
+
+## Main website
+
+- Homepage: https://swaroopnaik885.github.io/CaliperPlus/
+
+## Project pages
+
+- Ceramic and Graphene Coating concept: https://swaroopnaik885.github.io/CaliperPlus/Pages/CG.html
+- Paint Protection Film concept: https://swaroopnaik885.github.io/CaliperPlus/Pages/PPF.html
+- Insurance Claims concept: https://swaroopnaik885.github.io/CaliperPlus/Pages/IC.html
+- Body Shop concept: https://swaroopnaik885.github.io/CaliperPlus/Pages/BS.html
+- Detailing and Interior Cleaning concept: https://swaroopnaik885.github.io/CaliperPlus/Pages/DI.html
+- Service Enquiry page concept: https://swaroopnaik885.github.io/CaliperPlus/Pages/Service.html
+- Wrap Jobs concept: https://swaroopnaik885.github.io/CaliperPlus/Pages/WW.html
+- Explore Our Packages concept: https://swaroopnaik885.github.io/CaliperPlus/Pages/EOP.html
+
+## Topics covered
+
+- Automotive website design
+- Car detailing website design concepts
+- Automotive UI/UX
+- Responsive website design
+- Frontend development
+- Automotive landing page design
+- Automotive website inspiration
+
+## Technical information
+
+- Frontend: HTML, CSS, JavaScript, Tailwind CSS
+- Hosting: GitHub Pages
+- Sitemap: https://swaroopnaik885.github.io/CaliperPlus/sitemap.xml
+- Robots file: https://swaroopnaik885.github.io/CaliperPlus/robots.txt
+
+## Important clarification
+
+CaliperPlus is a fictional demonstration website. Its automotive services, enquiry pages, and business-style content are part of the design concept. It should not be represented as a real business that accepts or fulfils automotive service bookings.
